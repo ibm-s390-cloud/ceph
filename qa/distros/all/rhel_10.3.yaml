@@ -1,5 +1,5 @@
 os_type: rhel
-os_version: "10.3"
+os_version: "10.0"
 overrides:
   selinux:
     allowlist:
